@@ -33,7 +33,7 @@ body{
     border-radius: 50%;
     position: absolute;
     left: 7.5%;
-    top: 9.3%;
+    top: 9.9%;
 }
 .base h3{
     font-family: "Poppins", sans-serif;
@@ -160,7 +160,7 @@ input{
         margin-top: -3px;
     }
     .circle{
-        top: 7%;
+        top: 7.7%;
         left: 13.5%;
         width: 20px;
         height: 20px;
